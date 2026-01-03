@@ -4,7 +4,7 @@ internal class Program
 {
     private static void Main(string[] args)
     {
-        bool isPalindrome = Palindrome.IsPalindrome(1001);
-        Console.WriteLine(isPalindrome);
+        int resultInt = RomanToInt.Convert("XXIVV");
+        Console.WriteLine(resultInt);
     }
 }
