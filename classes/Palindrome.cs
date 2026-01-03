@@ -12,7 +12,7 @@ namespace leetcode_challenge.classes
         // }
 
         // without convert to string
-        public static bool isPalindrome(int x)
+        public static bool IsPalindrome(int x)
         {
             if (x == 0) return true;
             if (x % 10 == 0) return false;
